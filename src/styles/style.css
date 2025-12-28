@@ -1,0 +1,344 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f8f5;
+    color: #2d2d2d;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header - visible only on desktop */
+.site-header {
+    background: #f8f6f2;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #e5e0d8;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.logo-icon {
+    height: 70px;
+    width: auto;
+}
+
+.site-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #3a5f3f;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Navigation */
+.nav-bar {
+    background: #3a5f3f;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 3.5rem;
+    margin: 0;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 500;
+    position: relative;
+    display: inline-block;           /* important for correct centering */
+    padding: 0.6rem 0;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+    color: #e0c070;
+}
+
+/* Underline - starts from center and grows perfectly */
+.nav-list a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 50%;
+    background: linear-gradient(90deg, #e0c070, #ffd700);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(-50%);
+}
+
+.nav-list a:hover::after,
+.nav-list a:focus::after {
+    width: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Mobile nav brand (hamburger left + Little Lemon text right) */
+.mobile-nav-brand {
+    display: none;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-brand-text {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 36px;
+    height: 28px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 100%;
+    height: 4px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(46,139,87,0.9), rgba(34,139,34,0.8)),
+                url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&auto=format&fit=crop') center/cover;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.15);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.2rem);
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Button */
+.btn-primary {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: #FFD700;
+    color: #2E8B57;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #FFA500;
+    transform: translateY(-3px);
+}
+
+/* Features Section */
+.features {
+    padding: 5rem 0;
+    background: #fff;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 2.5rem;
+}
+
+.feature-card {
+    background: #fdfaf7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.feature-content {
+    padding: 1.8rem 1.6rem;
+}
+
+.feature-content h3 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: #3a5f3f;
+}
+
+.feature-link {
+    color: #3a5f3f;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.feature-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: #2E8B57;
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.footer-logo-img {
+    height: 60px;
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   MOBILE STYLES
+   ========================================================================== */
+@media (max-width: 768px) {
+    .site-header {
+        display: none;                      /* hide desktop header logo + text on mobile */
+    }
+
+    .mobile-nav-brand {
+        display: flex;                      /* show hamburger + text */
+        justify-content: space-between;     /* ← text left, hamburger right */
+        align-items: center;
+    }
+
+    .hamburger {
+        display: flex;
+        order: 2;                           /* moves to RIGHT */
+        margin-left: auto;                  /* extra push to right edge */
+    }
+
+    .mobile-brand-text {
+        order: 1;                           /* moves to LEFT */
+    }
+
+    .nav-container {
+        padding: 1rem;
+    }
+
+    .nav-list {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #3a5f3f;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 2rem 0;
+        transform: translateY(-15px);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.4s ease;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+    }
+
+    .nav-list.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-list a {
+        font-size: 1.25rem;
+        padding: 0.8rem 2rem;
+        width: 100%;
+        text-align: center;
+        color: white;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+    .hamburger,
+    .mobile-nav-brand {
+        display: none;
+    }
+
+    .nav-list {
+        display: flex !important;
+    }
+}

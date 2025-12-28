@@ -1,0 +1,70 @@
+/* Hero section */
+.booking-hero {
+    /* Linear gradient overlay on top of the image */
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url('../assets/booking-hero.png') center/cover no-repeat;
+    
+    color: #fff;
+    text-align: center;
+    padding: 6rem 1rem;
+}
+
+.booking-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.booking-hero p {
+    font-size: 1.25rem;
+}
+
+/* Booking form */
+.booking-form-section {
+    padding: 4rem 1rem;
+    background-color: #f7f7f7;
+}
+
+.booking-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.booking-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.booking-form input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.booking-form button.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #f4ce14; /* Match your brand color */
+    color: #000;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.booking-form button.btn:hover {
+    background-color: #e0b800;
+}

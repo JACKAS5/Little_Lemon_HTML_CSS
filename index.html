@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Lemon - Mediterranean Restaurant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+<body>
+    <!-- Header - visible on desktop only (logo + text) -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo-wrapper">
+                <img src="./src/assets/Logo.png" alt="Little Lemon Logo" class="logo-icon" />
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-container container">
+            <!-- Mobile: Hamburger left + Little Lemon text right -->
+            <div class="mobile-nav-brand">
+                <button class="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <span class="mobile-brand-text">Little Lemon</span>
+            </div>
+
+            <!-- Navigation links -->
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="/src/pages/menu.html">Menu</a></li>
+                <li><a href="/src/pages/book.html">Book</a></li>
+                <li><a href="/src/pages/about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <article class="hero-content">
+                    <h1>Discover the Taste of the Mediterranean</h1>
+                    <p>
+                        Little Lemon brings authentic Mediterranean flavors to your table.<br />
+                        Fresh ingredients, traditional recipes, and warm hospitality.
+                    </p>
+                    <a href="/src/pages/book.html" class="btn btn-primary">Reserve a Table</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <img src="src/assets/Mediterranean Grilled Dishes.png" alt="Mediterranean Grilled Dishes" />
+                        <div class="feature-content">
+                            <h3>Our New Menu</h3>
+                            <p>Discover fresh seasonal ingredients and authentic Mediterranean recipes prepared with passion.</p>
+                            <a href="#" class="feature-link">Explore Menu →</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="/src/assets/Cozy Restaurant Table.png" alt="Cozy Restaurant Table" />
+                        <div class="feature-content">
+                            <h3>Book a Table</h3>
+                            <p>Reserve your spot for an unforgettable dining experience with friends and family.</p>
+                            <a href="booking.html" class="feature-link">Book Now →</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="/src/assets/Chef preparing fresh food.png" alt="Chef preparing fresh food" />
+                        <div class="feature-content">
+                            <h3>Opening Hours</h3>
+                            <p>
+                                Monday - Friday: 12:00 - 22:00<br />
+                                Saturday: 11:00 - 23:00<br />
+                                Sunday: 12:00 - 21:00
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="./src/assets/Logo.png" alt="Little Lemon Logo" class="footer-logo-img" />
+            <p>© Copyright Little Lemon 2025</p>
+        </div>
+    </footer>
+
+    <script src="src/scripts/mobile-menu.js" defer></script>
+</body>
+</html>

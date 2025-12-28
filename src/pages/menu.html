@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Little Lemon</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/style.css" />
+    <link rel="stylesheet" href="/src/styles/menu.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="logo-wrapper">
+          <img
+            src="/src/assets/Logo.png"
+            alt="Little Lemon Logo"
+            class="logo-icon"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+      <div class="nav-container container">
+        <!-- Mobile nav brand -->
+        <div class="mobile-nav-brand">
+          <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <span class="mobile-brand-text">Little Lemon</span>
+        </div>
+
+        <ul class="nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Menu Hero -->
+      <section class="menu-hero">
+        <div class="container">
+          <h1>Our Menu</h1>
+          <p>Fresh, authentic Mediterranean flavors crafted with passion</p>
+        </div>
+      </section>
+
+      <!-- Menu Content -->
+      <section class="menu-content">
+        <div class="container">
+          <!-- Appetizers -->
+          <div class="menu-category">
+            <h2>Appetizers</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Hummus & Warm Pita"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Hummus & Warm Pita</h3>
+                  <p>
+                    Creamy chickpea spread with olive oil, paprika & fresh herbs
+                  </p>
+                  <span class="price">$9.50</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1598514982954-9d8b53a6d4f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Falafel Bites"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Falafel Bites</h3>
+                  <p>
+                    Crispy chickpea patties with tahini sauce & pickled
+                    vegetables
+                  </p>
+                  <span class="price">$8.90</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Dolmades"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Dolmades</h3>
+                  <p>Grape leaves stuffed with rice, lemon & aromatic herbs</p>
+                  <span class="price">$7.95</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Mains -->
+          <div class="menu-category">
+            <h2>Main Courses</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Grilled Lamb Souvlaki"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Grilled Lamb Souvlaki</h3>
+                  <p>Tender marinated lamb skewers, tzatziki & Greek salad</p>
+                  <span class="price">$19.90</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Mediterranean Sea Bass"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Mediterranean Sea Bass</h3>
+                  <p>
+                    Whole grilled sea bass with lemon, olive oil & fresh herbs
+                  </p>
+                  <span class="price">$25.50</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1556911220-b0b27e5c8d2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Vegetarian Moussaka"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Vegetarian Moussaka</h3>
+                  <p>Layers of eggplant, zucchini, lentils & béchamel sauce</p>
+                  <span class="price">$17.50</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Desserts -->
+          <div class="menu-category">
+            <h2>Desserts</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Baklava"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Baklava</h3>
+                  <p>Layers of filo pastry, nuts & honey syrup</p>
+                  <span class="price">$7.50</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1550617931-eb3a9e8f3f3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Greek Yogurt with Honey"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Greek Yogurt with Honey & Walnuts</h3>
+                  <p>Creamy yogurt topped with local honey & toasted walnuts</p>
+                  <span class="price">$6.90</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Drinks -->
+          <div class="menu-category">
+            <h2>Drinks</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1621263764925-5a4c6e6c3e3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Fresh Lemonade"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Fresh Lemonade</h3>
+                  <p>Hand-squeezed lemons with fresh mint</p>
+                  <span class="price">$4.50</span>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1554110397-9bac0834e6e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Greek Coffee"
+                  class="menu-item-image"
+                  loading="lazy"
+                />
+                <div class="menu-item-content">
+                  <h3>Greek Coffee</h3>
+                  <p>Traditional strong coffee with foam</p>
+                  <span class="price">$3.90</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div class="menu-cta">
+            <a href="/src/pages/book.html" class="btn btn-primary"
+              >Reserve Your Table Now</a
+            >
+            <p>Experience the full menu in our cozy atmosphere</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <img
+          src="src/assets/Logo.png"
+          alt="Little Lemon Logo"
+          class="footer-logo-img"
+        />
+        <p>© Copyright Little Lemon 2025</p>
+      </div>
+    </footer>
+
+    <script src="/src/scripts/mobile-menu.js" defer></script>
+  </body>
+</html>
